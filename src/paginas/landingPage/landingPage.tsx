@@ -1,4 +1,3 @@
-import Header from "./componentes/header";
 import BtnPrincipal from "../../componentesGenerales/botones/botonPrincipal";
 function LandingPage() {
   return (
