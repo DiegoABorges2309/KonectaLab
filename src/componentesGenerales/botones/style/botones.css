@@ -1,10 +1,21 @@
 .btnPrincipal {
   text-align: center;
+  font-family: var(--fuente-inter);
+  font-size: clam(12px, 4vw + 1rem, 14);
   border-width: 0px;
-  border-radius: 16px;
+  border-radius: 8px;
   background-color: var(--color-principal);
-  padding: 10px 10px;
-  width: 20vh;
-  height: 10vh;
+  padding: 10px;
+  min-width: 75px;
+  max-width: 200px;
+  width: 10%;
+  height: 35px;
+  margin: auto;
   color: var(--color-texto-claro);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  white-space: nowrap;
 }

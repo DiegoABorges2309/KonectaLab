@@ -1,6 +1,48 @@
-:root {
-  --color-principal : #B73EE6;
-  --color-secundario : #CD80EB;
-  --color-texto-claro : #F3F1F9;
+@font-face {
+  font-family: "inter";
+  src: url("./assets/fuentes/Inter_18pt-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
 }
 
+@font-face {
+  font-family: "gurajada";
+  src: url("./assets/fuentes/Gurajada-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ubuntu-light";
+  src: url("./assets/fuentes/Ubuntu-Light.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "ubuntu-regular";
+  src: url("./assets/fuentes/Ubuntu-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "jetbrains";
+  src: url("./assets/fuentes/JetBrainsMono-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+}
+
+:root {
+  --color-principal: #B73EE6;
+  --color-secundario: #CD80EB;
+  --color-principal-oscuro: #2F2933;
+  --color-principal-oscuro-claro: #573D66;
+  --color-texto-claro: #F3F1F9;
+
+  --fuente-inter: "inter", sans-serif;
+  --fuente-gurajada: "gurajada", sans-serif;
+  --fuente-ubuntu-ligera: "ubuntu-light", sans-serif;
+  --fuente-ubuntu-regular: "ubuntu-regular", sans-serif;
+  --fuente-jetbrains: "jetbrains", sans-serif;
+}

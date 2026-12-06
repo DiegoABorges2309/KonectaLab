@@ -1,10 +1,10 @@
-import BtnPrincipal from "../../componentesGenerales/botones/botonPrincipal";
+import "./landingPage.css"
+import Header from "./componentes/header";
 function LandingPage() {
   return (
-    <>
-      <BtnPrincipal texto="hola"></BtnPrincipal>
-      <BtnPrincipal texto="Hablame"></BtnPrincipal>
-    </>
+    <body>
+      <Header />
+    </body>
   );
 }
 export default LandingPage;

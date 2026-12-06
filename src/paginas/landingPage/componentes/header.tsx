@@ -1,12 +1,11 @@
 import "./style/header.css"
+import KonectalabLogo from "../../../componentesGenerales/logo/konectaLab";
 
 function Header() {
   return (
-    <>
-      <p>
-        hola
-      </p>
-    </>
+    <header>
+      <KonectalabLogo />
+    </header>
   );
 }
 

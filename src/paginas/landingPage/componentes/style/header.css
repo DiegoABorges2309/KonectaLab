@@ -1,1 +1,5 @@
-
+header {
+  background-color: var(--color-texto-claro);
+  width: 100%;
+  padding: 15px;
+}
