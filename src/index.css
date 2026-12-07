@@ -45,4 +45,6 @@
   --fuente-ubuntu-ligera: "ubuntu-light", sans-serif;
   --fuente-ubuntu-regular: "ubuntu-regular", sans-serif;
   --fuente-jetbrains: "jetbrains", sans-serif;
+
+  --tamano-letras-default: clamp(0.9rem, 4vw + 1rem, 1rem);
 }

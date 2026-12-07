@@ -1,21 +1,58 @@
-.btnPrincipal {
+.boton {
   text-align: center;
   font-family: var(--fuente-inter);
-  font-size: clam(12px, 4vw + 1rem, 14);
-  border-width: 0px;
+  font-size: var(--tamano-texto-default);
+  border-width: 2px;
   border-radius: 8px;
-  background-color: var(--color-principal);
+  border-style: solid;
   padding: 10px;
   min-width: 75px;
   max-width: 200px;
-  width: 10%;
+  width: max-content;
   height: 35px;
   margin: auto;
-  color: var(--color-texto-claro);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 5px;
   cursor: pointer;
   white-space: nowrap;
+
+}
+
+.principal {
+  background-color: var(--color-principal);
+  border-color: var(--color-principal);
+  color: var(--color-texto-claro);
+}
+
+.boton.principal:hover {
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+}
+
+.boton.principal:active {
+  background-color: var(--color-texto-claro);
+  border-width: 2px;
+  border-color: var(--color-principal-oscuro);
+  color: var(--color-principal-oscuro);
+}
+
+.secundario {
+  background-color: transparent;
+  color: var(--color-principal);
+  border-width: 2px;
+  border-color: var(--color-principal);
+}
+
+.boton.secundario:hover {
+  background-color: var(--color-principal-oscuro-claro);
+  border-color: var(--color-principal-oscuro-claro);
+  color: var(--color-texto-claro);
+}
+
+.boton.secundario:active {
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+  color: var(--color-texto-claro);
 }

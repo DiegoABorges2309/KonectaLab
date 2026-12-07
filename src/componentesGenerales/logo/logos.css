@@ -1,7 +1,7 @@
 .base {
   display: flex;
   flex-direction: row;
-  width: max-content;
+  width: min-content;
   height: 50px;
   gap: 2px;
 }
@@ -14,7 +14,7 @@
 
 .konecta {
   color: var(--color-principal-oscuro);
-  font-size: 70px;
+  font-size: 65px;
   font-family: var(--fuente-gurajada);
 }
 
@@ -28,5 +28,5 @@
 }
 
 .base.konectaLab img {
-  width: 10%;
+  width: 30px;
 }

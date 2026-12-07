@@ -1,5 +1,48 @@
 header {
+  display: flex;
+  flex-direction: row;
+  gap: 15%;
+  align-items: center;
+  justify-content: center;
   background-color: var(--color-texto-claro);
   width: 100%;
   padding: 15px;
+  box-sizing: border-box;
+}
+
+.seccion-vinculos {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  padding: 10px;
+}
+
+.seccion-botones {
+  width: max-content;
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.seccion-mobiles {
+  width: min-content;
+  display: none;
+}
+
+@media(max-width:1000px) {
+  header {
+    gap: 40%;
+  }
+
+  .seccion-vinculos {
+    display: none;
+  }
+
+  .seccion-botones {
+    display: none;
+  }
+
+  .seccion-mobiles {
+    display: block;
+  }
 }

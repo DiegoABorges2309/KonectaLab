@@ -1,0 +1,12 @@
+button {
+  border-width: 2px;
+  border-radius: 8px;
+  border-style: solid;
+  background-color: var(--color-texto-claro);
+  padding: 10px;
+}
+
+button:active {
+  color: var(--color-principal);
+  border-color: var(--color-principal);
+}

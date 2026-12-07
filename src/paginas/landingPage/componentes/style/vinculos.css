@@ -1,0 +1,16 @@
+a {
+  color: var(--color-principal-oscuro);
+  cursor: pointer;
+  font-family: var(--fuente-inter);
+  font-size: var(--tamano-texto-defaul);
+  background-color: transparent;
+  border-width: 0px;
+  text-decoration: none;
+  transform: scale(1);
+  transition: transform 0.25s ease;
+}
+
+a:hover {
+  color: var(--color-principal);
+  transform: scale(1.05);
+}
