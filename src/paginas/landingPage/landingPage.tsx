@@ -1,10 +1,11 @@
 import "./landingPage.css"
 import Header from "./componentes/header";
+
 function LandingPage() {
   return (
-    <body>
+    <section className="cuerpo">
       <Header />
-    </body>
+    </section>
   );
 }
 export default LandingPage;

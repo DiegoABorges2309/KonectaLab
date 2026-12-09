@@ -27,8 +27,8 @@
 }
 
 .boton.principal:hover {
-  background-color: var(--color-secundario);
-  border-color: var(--color-secundario);
+  background-color: var(--color-principal-hover);
+  border-color: var(--color-principal-hover);
 }
 
 .boton.principal:active {

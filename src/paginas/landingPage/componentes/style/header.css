@@ -29,10 +29,8 @@ header {
   display: none;
 }
 
-@media(max-width:1000px) {
-  header {
-    gap: 40%;
-  }
+
+@media(max-width:1040px) {
 
   .seccion-vinculos {
     display: none;
@@ -43,6 +41,7 @@ header {
   }
 
   .seccion-mobiles {
-    display: block;
+    display: flex;
+    margin-left: auto;
   }
 }
