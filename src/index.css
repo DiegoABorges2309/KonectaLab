@@ -49,3 +49,8 @@
 
   --tamano-letras-default: clamp(0.9rem, 4vw + 1rem, 1rem);
 }
+
+body {
+  margin: 0px;
+  position: relative;
+}

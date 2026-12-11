@@ -9,9 +9,9 @@ import { LucideUserRound } from "lucide-react";
 import { LucideUserRoundPlus } from "lucide-react";
 import { LucideTextAlignJustify } from "lucide-react";
 
-function Header() {
+function Header({ setEsVisible }: { setEsVisible: () => void }) {
   return (
-    <header>
+    <header className="encabezado">
       <KonectalabLogo />
       <section className={"seccion-vinculos"}>
         <Vinculo texto="Inicio" />
@@ -32,6 +32,7 @@ function Header() {
       <section className={"seccion-mobiles"}>
         <BtnMenu
           texto=""
+          accion={setEsVisible}
           icono={LucideTextAlignJustify} />
       </section>
     </header>
