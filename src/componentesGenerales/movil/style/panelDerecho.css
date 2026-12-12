@@ -1,20 +1,65 @@
 .menu {
   position: absolute;
+  display: flex;
+  flex-direction: column;
   background-color: var(--color-texto-claro);
-  width: 70%;
+  width: 50%;
   height: 100%;
-  transform: translateX(150%);
+  padding: 15px;
+  transform: translateX(200%);
+  box-sizing: border-box;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  gap: 5px;
+}
+
+.seccion-vinculos-movil {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 20px;
+}
+
+.seccion-botones-movil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.menu-h1 {
+  font-family: var(--fuente-inter);
+  text-align: end;
+  color: var(--color-principal);
+  margin: 0px;
+}
+
+.line {
+  color: rgba(0, 0, 0, 1);
+  width: 100%;
+}
+
+.btn-volver {
+  display: flex;
+  gap: 30px;
+  border-width: 0px;
+  font-family: var(--fuente-inter);
+  font-size: var(--tamano-letras-default);
+  text-align: end;
+  align-items: center;
+  justify-content: flex-end;
+  color: var(--color-principal-oscuro);
 }
 
 @keyframes animacion-movimiento-lateral {
   from {
     opacity: 0;
-    transform: translateX(150%);
+    transform: translateX(200%);
   }
 
   to {
     opacity: 1;
-    transform: translateX(45%);
+    transform: translateX(100%);
   }
 }
 

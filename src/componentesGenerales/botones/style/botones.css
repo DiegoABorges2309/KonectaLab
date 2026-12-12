@@ -8,16 +8,14 @@
   padding: 10px;
   min-width: 75px;
   max-width: 200px;
-  width: max-content;
+  width: 150px;
   height: 35px;
-  margin: auto;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 5px;
   cursor: pointer;
   white-space: nowrap;
-
 }
 
 .principal {

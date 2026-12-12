@@ -14,20 +14,10 @@ function Header({ setEsVisible }: { setEsVisible: () => void }) {
     <header className="encabezado">
       <KonectalabLogo />
       <section className={"seccion-vinculos"}>
-        <Vinculo texto="Inicio" />
-        <Vinculo texto="Servicios" />
-        <Vinculo texto="Contactos" />
-        <Vinculo texto="¿Quienes somos?" />
+        <SeccionVinculos />
       </section>
       <section className={"seccion-botones"}>
-        <BtnSecundario
-          texto="Registrarse"
-          icono={LucideUserRoundPlus}
-        />
-        <BtnPrincipal
-          texto="Iniciar Sesión"
-          icono={LucideUserRound}
-        />
+        <SeccionBotones />
       </section>
       <section className={"seccion-mobiles"}>
         <BtnMenu
@@ -36,6 +26,32 @@ function Header({ setEsVisible }: { setEsVisible: () => void }) {
           icono={LucideTextAlignJustify} />
       </section>
     </header>
+  );
+}
+
+export function SeccionVinculos() {
+  return (
+    <>
+      <Vinculo texto="Inicio" />
+      <Vinculo texto="Servicios" />
+      <Vinculo texto="Contactos" />
+      <Vinculo texto="¿Quienes somos?" />
+    </>
+  );
+}
+
+export function SeccionBotones() {
+  return (
+    <>
+      <BtnSecundario
+        texto="Registrarse"
+        icono={LucideUserRoundPlus}
+      />
+      <BtnPrincipal
+        texto="Iniciar Sesión"
+        icono={LucideUserRound}
+      />
+    </>
   );
 }
 
