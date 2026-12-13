@@ -48,6 +48,7 @@
   --fuente-jetbrains: "jetbrains", sans-serif;
 
   --tamano-letras-default: clamp(0.9rem, 4vw + 1rem, 1rem);
+  --tamano-letras-alto: clamp(1.5rem, 4vw + 1rem, 2rem);
 }
 
 body {

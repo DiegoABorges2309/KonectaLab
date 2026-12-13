@@ -1,7 +1,7 @@
 import "./landingPage.css"
 import Header from "./componentes/header"
 import PanelDerecho from "../../componentesGenerales/movil/panelDerecho";
-
+import Hero from "./componentes/hero.tsx"
 import { useState } from "react"
 
 function LandingPage() {
@@ -13,6 +13,7 @@ function LandingPage() {
         esVisible={panelEsVisible}
         setEsVisible={() => setPanelEsVisible(!panelEsVisible)}
       />
+      <Hero />
     </div>
   );
 }

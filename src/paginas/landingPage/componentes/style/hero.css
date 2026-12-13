@@ -1,0 +1,53 @@
+.cuerpo-hero {
+  position: relative;
+  width: max-content;
+  height: max-content;
+  display: grid;
+  background-color: red;
+}
+
+.hero-image {
+  width: 100vw;
+}
+
+.textos-div {
+  top: 12%;
+  left: 10%;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  width: max-content;
+}
+
+.botones-div {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.titulo-h1 {
+  margin: 0px;
+  font-family: var(--fuente-gurajada);
+  font-size: clamp(10rem, 4vw + 1rem, 10rem);
+  font-weight: lighter;
+  line-height: 0.70;
+  color: var(--color-principal);
+  width: 1000px;
+}
+
+.texto {
+  font-family: var(--fuente-ubuntu-regular);
+  font-size: var(--tamano-letras-alto);
+  margin: 0px;
+}
+
+.texto-principal {
+  color: var(--color-principal-oscuro);
+  width: 800px;
+}
+
+.texto-secundario {
+  color: var(--color-principal-oscuro-claro);
+  width: 850px;
+}
