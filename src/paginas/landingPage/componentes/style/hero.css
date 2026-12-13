@@ -1,7 +1,6 @@
 .cuerpo-hero {
   position: relative;
-  width: max-content;
-  height: max-content;
+  width: 100%;
   display: grid;
   background-color: red;
 }
@@ -11,12 +10,12 @@
 }
 
 .textos-div {
-  top: 12%;
+  top: 10%;
   left: 10%;
   position: absolute;
   display: flex;
+  gap: 25px;
   flex-direction: column;
-  gap: 35px;
   width: max-content;
 }
 
@@ -29,16 +28,16 @@
 .titulo-h1 {
   margin: 0px;
   font-family: var(--fuente-gurajada);
-  font-size: clamp(10rem, 4vw + 1rem, 10rem);
+  font-size: clamp(3rem, 7vw + 1rem, 10rem);
   font-weight: lighter;
   line-height: 0.70;
   color: var(--color-principal);
-  width: 1000px;
+  width: 35vw;
 }
 
 .texto {
   font-family: var(--fuente-ubuntu-regular);
-  font-size: var(--tamano-letras-alto);
+  font-size: clamp(0.2rem, 1vw + 1rem, 2rem);
   margin: 0px;
 }
 

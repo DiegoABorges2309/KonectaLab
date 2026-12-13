@@ -8,11 +8,11 @@ function LandingPage() {
   const [panelEsVisible, setPanelEsVisible] = useState(false);
   return (
     <div className="cuerpo">
-      <Header setEsVisible={() => setPanelEsVisible(!panelEsVisible)} />
       <PanelDerecho
         esVisible={panelEsVisible}
         setEsVisible={() => setPanelEsVisible(!panelEsVisible)}
       />
+      <Header setEsVisible={() => setPanelEsVisible(!panelEsVisible)} />
       <Hero />
     </div>
   );
