@@ -54,3 +54,10 @@
   border-color: var(--color-secundario);
   color: var(--color-texto-claro);
 }
+
+@media(max-width:440px) {
+  .boton {
+    width: 100%;
+    max-width: 100%;
+  }
+}

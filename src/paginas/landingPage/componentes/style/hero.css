@@ -14,7 +14,7 @@
   left: 10%;
   position: absolute;
   display: flex;
-  gap: 25px;
+  gap: 20px;
   flex-direction: column;
   width: max-content;
 }
@@ -49,4 +49,69 @@
 .texto-secundario {
   color: var(--color-principal-oscuro-claro);
   width: 850px;
+}
+
+.div-movil {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+
+.hero-image-movil {
+  display: none;
+  width: 100vw;
+}
+
+@media(max-width:1040px) {
+  .tarjeta-div {
+    display: none;
+  }
+}
+
+@media(max-width:440px) {
+  .titulo-h1 {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    text-align: center;
+  }
+
+  .botones-movil {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .texto {
+    width: 100%;
+  }
+
+  .div-movil {
+    width: 100%;
+    border-radius: 16px;
+    box-sizing: border-box;
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 15px;
+    gap: 20px;
+    box-shadow: 0 3px 3px 4 rgba(0, 0, 0, 0.15);
+  }
+
+  .textos-div {
+    box-sizing: border-box;
+    padding: 10px;
+    top: 0%;
+    left: 0%;
+    width: 100vw;
+  }
+
+  .hero-image {
+    display: none;
+  }
+
+  .hero-image-movil {
+    display: flex;
+  }
 }
