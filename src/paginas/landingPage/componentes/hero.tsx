@@ -26,11 +26,10 @@ function Hero() {
         <div className="div-movil">
           <p
             className="texto texto-principal"
-          >Aprende tecnologías experimentando por tu cuenta,
-            sin la necesidad de una computadora o de tenerlo todo en local.</p>
+          >Aprende tecnología sin límites ni instalaciones complicadas.</p>
           <p
             className="texto texto-secundario"
-          >Accede a entornos virtuales de desarrollo directamente desde tu navegador.
+          >Explora laboratorios virtuales desde tu navegador.
           </p>
           <div className="botones-div botones-movil">
             <BtnSecundario

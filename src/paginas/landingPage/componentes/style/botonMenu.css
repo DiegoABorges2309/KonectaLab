@@ -3,7 +3,7 @@ button {
   border-radius: 8px;
   border-style: solid;
   background-color: var(--color-texto-claro);
-  padding: 10px;
+  padding: 5px;
 }
 
 button:active {

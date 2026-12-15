@@ -14,6 +14,7 @@ function LandingPage() {
       />
       <Header setEsVisible={() => setPanelEsVisible(!panelEsVisible)} />
       <Hero />
+      <h1>qweqweqw</h1>
     </div>
   );
 }

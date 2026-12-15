@@ -37,10 +37,9 @@
 }
 
 .secundario {
-  background-color: transparent;
-  color: var(--color-principal);
-  border-width: 2px;
-  border-color: var(--color-principal);
+  background-color: var(--color-secundario);
+  border-color: var(--color-secundario);
+  color: var(--color-texto-claro);
 }
 
 .boton.secundario:hover {

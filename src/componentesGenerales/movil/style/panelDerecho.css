@@ -42,13 +42,14 @@
 
 .btn-volver {
   display: flex;
-  gap: 30px;
-  border-width: 0px;
+  gap: 5px;
+  border-width: 1px;
+  border-color: rgba(0, 0, 0, 0.05);
   font-family: var(--fuente-inter);
   font-size: var(--tamano-letras-default);
-  text-align: end;
+  text-align: center;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: center;
   color: var(--color-principal-oscuro);
 }
 

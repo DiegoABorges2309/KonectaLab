@@ -11,21 +11,23 @@ import { LucideTextAlignJustify } from "lucide-react";
 
 function Header({ setEsVisible }: { setEsVisible: () => void }) {
   return (
-    <header className="encabezado">
-      <KonectalabLogo />
-      <section className={"seccion-vinculos"}>
-        <SeccionVinculos />
-      </section>
-      <section className={"seccion-botones"}>
-        <SeccionBotones />
-      </section>
-      <section className={"seccion-mobiles"}>
-        <BtnMenu
-          texto=""
-          accion={setEsVisible}
-          icono={LucideTextAlignJustify} />
-      </section>
-    </header>
+    <section className="seccion-encabezado">
+      <header className="encabezado">
+        <KonectalabLogo />
+        <section className={"seccion-vinculos"}>
+          <SeccionVinculos />
+        </section>
+        <section className={"seccion-botones"}>
+          <SeccionBotones />
+        </section>
+        <section className={"seccion-mobiles"}>
+          <BtnMenu
+            texto=""
+            accion={setEsVisible}
+            icono={LucideTextAlignJustify} />
+        </section>
+      </header>
+    </section>
   );
 }
 
