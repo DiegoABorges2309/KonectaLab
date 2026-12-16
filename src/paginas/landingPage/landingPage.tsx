@@ -2,6 +2,7 @@ import "./landingPage.css"
 import Header from "./componentes/header"
 import PanelDerecho from "../../componentesGenerales/movil/panelDerecho";
 import Hero from "./componentes/hero.tsx"
+import Carrusel from "./componentes/carrusel.tsx";
 import { useState } from "react"
 
 function LandingPage() {
@@ -14,7 +15,7 @@ function LandingPage() {
       />
       <Header setEsVisible={() => setPanelEsVisible(!panelEsVisible)} />
       <Hero />
-      <h1>qweqweqw</h1>
+      <Carrusel />
     </div>
   );
 }

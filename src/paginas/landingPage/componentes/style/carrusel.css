@@ -1,0 +1,62 @@
+.cuerpo-carrusel {
+  padding-top: 30px;
+  position: relative;
+  box-sizing: border-box;
+  background-image: linear-gradient(to bottom, var(--color-texto-claro), #C6B9E2);
+  display: flex;
+  flex-direction: column;
+}
+
+.fondo-trivial-img {
+  width: 100%;
+  position: relative;
+}
+
+.seccion-sobre-fondo-trivial {
+  position: absolute;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  top: 0%;
+  left: 0%;
+  width: 100%;
+  height: 100%;
+}
+
+.div-texto {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+}
+
+.div-titulo {
+  gap: 10px;
+  display: flex;
+  flex-direction: row;
+}
+
+.titulo {
+  font-family: var(--fuente-inter);
+  font-size: clamp(0.5rem, 2vw + 1rem, 3rem);
+  text-align: center;
+  margin: 0px;
+}
+
+.oscuro {
+  color: var(--color-principal-oscuro);
+}
+
+.emblematico {
+  color: var(--color-principal);
+  background-color: transparent;
+}
+
+.texto-div-texto {
+  width: 50%;
+  margin: 0px;
+  font-family: var(--fuente-ubuntu-regular);
+  font-size: clamp(0.5rem, 1vw + 1rem, 1.5rem);
+  text-align: center;
+  color: var(--color-principal-oscuro);
+}
