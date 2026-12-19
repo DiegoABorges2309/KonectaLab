@@ -38,7 +38,7 @@
 
 .titulo {
   font-family: var(--fuente-inter);
-  font-size: clamp(0.5rem, 2vw + 1rem, 3rem);
+  font-size: clamp(0.5rem, 2vw + 0.5rem, 3rem);
   text-align: center;
   margin: 0px;
 }
@@ -52,11 +52,127 @@
   background-color: transparent;
 }
 
+.texto-a-la-izquierda {
+  text-align: left;
+}
+
 .texto-div-texto {
   width: 50%;
   margin: 0px;
   font-family: var(--fuente-ubuntu-regular);
-  font-size: clamp(0.5rem, 1vw + 1rem, 1.5rem);
-  text-align: center;
+  font-size: clamp(0.5rem, 1vw + 0.5rem, 1.5rem);
   color: var(--color-principal-oscuro);
+  text-align: center;
+}
+
+.div-carrusel {
+  width: 100%;
+  height: 80%;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  position: relative;
+}
+
+.div-carrusel-tarjeta {
+  box-shadow: 0 0 18px 4px rgba(0, 0, 0, 0.2);
+  display: flex;
+  box-sizing: border-box;
+  flex-direction: row;
+  position: absolute;
+  background-color: var(--color-texto-claro);
+  border-radius: 16px;
+  width: 70%;
+  height: 95%;
+}
+
+.div-carrusel-tarjeta-divisor-img {
+  display: flex;
+  width: max-content;
+  position: relative;
+  overflow: hidden;
+}
+
+.carrusel-img {
+  width: 200%;
+  border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px;
+}
+
+.div-carrusel-tarjeta-divisor-texto {
+  position: relative;
+  display: flex;
+  gap: 35px;
+  box-sizing: border-box;
+  flex-direction: column;
+  width: 20%;
+  padding-bottom: 5%;
+  padding-top: 5%;
+  padding-left: 2.5%;
+  padding-right: 10px;
+}
+
+.carrusel-tarjeta-texto-descriptivo {
+  font-family: var(--fuente-ubuntu-regular);
+  font-size: clamp(0.5rem, 1vw + 0.5rem, 1.5rem);
+  color: var(--color-principal-oscuro);
+  width: 400px;
+  text-align: left;
+  margin: 0px;
+}
+
+.carrusel-tarjeta-texto-titulo {
+  font-family: var(--fuente-inter);
+  font-size: clamp(0.5rem, 2vw + 1rem, 3rem);
+  width: 500px;
+  color: var(--color-principal);
+  margin-bottom: 25%;
+}
+
+@keyframes animacion-centro-izquierda {
+  from {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes animacion-izquierda-derecha {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+@keyframes animacion-derecha-centro {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+}
+
+.centro {
+  animation: animacion-derecha-centro 0.6s ease-out forwards;
+}
+
+.izquierda {
+  animation: animacion-centro-izquierda 0.6s ease-out forwards;
+}
+
+.derecha {
+  animation: animacion-izquierda-derecha 0.6s ease-out forwards;
 }
