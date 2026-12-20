@@ -1,3 +1,13 @@
+import type { ReactNode } from "react";
+
+export interface TarjetaCarruselInter {
+  imagen: string;
+  titulo: string;
+  estado: number;
+  accionBtn: () => void;
+  children: ReactNode;
+}
+
 export const DiccionarioEstados: Record<number, string> = {
   1: "centro",
   2: "izquierda",

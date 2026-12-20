@@ -6,7 +6,6 @@
 .encabezado {
   display: flex;
   flex-direction: row;
-  gap: 15%;
   align-items: center;
   justify-content: center;
   background-color: var(--color-texto-claro);
@@ -16,6 +15,7 @@
 }
 
 .seccion-vinculos {
+  margin: auto;
   display: flex;
   flex-direction: row;
   gap: 30px;
