@@ -13,6 +13,7 @@
 }
 
 .seccion-sobre-fondo-trivial {
+  box-sizing: border-box;
   position: absolute;
   padding-top: 40px;
   padding-bottom: 40px;
@@ -83,7 +84,7 @@
   background-color: var(--color-texto-claro);
   border-radius: 16px;
   width: 75%;
-  max-height: 90%;
+  height: 95%;
 }
 
 .div-carrusel-tarjeta-divisor-img {
@@ -187,4 +188,62 @@
   .div-carrusel-tarjeta-divisor-texto {
     padding: 3%;
   }
+}
+
+@media(max-width:1040px) {
+  .cuerpo-carrusel {
+    padding: 0px;
+  }
+
+  .fondo-trivial-img {
+    width: 0px;
+  }
+
+  .div-carrusel-tarjeta {
+    inset: 0;
+    bottom: auto;
+    top: clamp(0.5rem, 12vh, 1rem);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .div-carrusel-tarjeta {
+    width: 90%;
+    height: fit-content;
+  }
+
+  .seccion-sobre-fondo-trivial {
+    padding: 15px;
+    height: clamp(1rem, 100vw + 16rem, 45rem);
+    background-image: linear-gradient(to bottom, var(--color-texto-claro), #C6B9E2);
+  }
+
+  .div-titulo {
+    gap: 5px;
+  }
+
+  .texto-div-texto {
+    width: 100%;
+  }
+
+  .carrusel-img {
+    width: 83vw;
+    border-radius: 16px;
+  }
+
+  .div-carrusel-tarjeta-divisor-texto {
+    padding: 10px;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .div-children {
+    width: 100%;
+  }
+
+  .carrusel-tarjeta-texto-descriptivo {
+    width: 100%;
+  }
+
+
 }
