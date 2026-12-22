@@ -4,6 +4,8 @@ import PanelDerecho from "../../componentesGenerales/movil/panelDerecho";
 import Hero from "./componentes/hero.tsx"
 import Carrusel from "./componentes/carrusel.tsx";
 import ListaTecnologias from "./componentes/listaTecnologias.tsx";
+import ApartadoFinal from "./componentes/apartadoFinal.tsx";
+import { Konecta } from "./componentes/apartadoFinal.tsx";
 import { useState } from "react"
 
 function LandingPage() {
@@ -18,6 +20,8 @@ function LandingPage() {
       <Hero />
       <Carrusel />
       <ListaTecnologias />
+      <ApartadoFinal />
+      <Konecta />
     </div>
   );
 }

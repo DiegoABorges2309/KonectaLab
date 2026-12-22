@@ -1,5 +1,5 @@
 .seccion-lista-tecnologias {
-  background-image: linear-gradient(to bottom, #C6B9E2, #8C5CC9);
+  background-image: linear-gradient(to bottom, #C6B9E2, rgba(142, 95, 202, 0.60));
   padding: 10px;
   position: relative;
   display: flex;
@@ -15,8 +15,8 @@
   box-sizing: border-box;
   align-items: center;
   justify-content: center;
-  padding-top: 2%;
-  padding-bottom: 2%;
+  padding-top: 3%;
+  padding-bottom: 8%;
   margin: auto;
 }
 
