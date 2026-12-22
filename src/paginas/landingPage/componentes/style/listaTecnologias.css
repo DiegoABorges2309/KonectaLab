@@ -77,3 +77,42 @@
   width: 100%;
   max-width: 30vw;
 }
+
+@media(max-width:1040px) {
+  .seccion-tarjeta-tecnologicas {
+    width: 90%;
+    padding: 10px;
+  }
+
+  .div-lista {
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .seccion-lista-tecnologias {
+    gap: 10px
+  }
+
+  .div-lista-tecnologias {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0%;
+  }
+
+  .texto-tecnologias {
+    width: 100%;
+    max-width: 75vw;
+  }
+
+  .titulo-tecnologias-img {
+    width: 6vw;
+    height: 6vw;
+  }
+
+  .div-imagen-mensaje img {
+    width: 80vw;
+  }
+
+}
