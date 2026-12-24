@@ -2,6 +2,7 @@
   display: flex;
   flex-direction: column;
   margin: 0px;
+  width: 100%;
   gap: 5px;
 }
 
@@ -21,6 +22,7 @@
   text-decoration: none;
   font-family: var(--fuente-inter);
   font-size: 16px;
+  color: var(--color-principal-oscuro);
   width: 100%;
   box-sizing: border-box;
 }
