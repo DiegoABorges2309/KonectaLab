@@ -1,14 +1,17 @@
-import "./inicioSesion.css"
 import "../landingPage/componentes/style/carrusel.css"
+import "./inicioSesion.css"
 import KonectalabLogo from "../../componentesGenerales/logo/konectaLab";
-import BarraTexto, { BarraTextoPassword } from "../../componentesGenerales/inputs/barraTexto";
+import BarraTexto from "../../componentesGenerales/inputs/barraTexto";
 import Vinculo from "../landingPage/componentes/vinculos";
 import BtnPrincipal from "../../componentesGenerales/botones/botonPrincipal";
 
 import { useState } from "react";
+import BtnSecundario from "../../componentesGenerales/botones/botonSecundario";
 
 function InicioSesion() {
+  const [esInicioSesion, setEsInicioSesion] = useState(true);
   const [usuario, setUsuario] = useState("");
+  const [email, setEmail] = useState("");
   const [contrasena, setContrasena] = useState("");
 
   const cambiarTextoUsuario = (texto: string) => {
@@ -17,7 +20,9 @@ function InicioSesion() {
   const cambiarTextoContrasena = (texto: string) => {
     setContrasena(texto);
   };
-
+  const cambiarTextoEmail = (texto: string) => {
+    setEmail(texto);
+  };
 
   return (
     <div className="cuerpo-inicio-sesion">
@@ -26,18 +31,25 @@ function InicioSesion() {
           <KonectalabLogo />
           <div className="div-inputs">
             <h1
-              className="carrusel-tarjeta-texto-titulo titulo-sesion">
-              Iniciar sesión
+              className="carrusel-tarjeta-texto-titulo violeta titulo-sesion">
+              {esInicioSesion ? "Iniciar sesión" : "Registrarse"}
             </h1>
             <BarraTexto
-              texto="Ejem: Juan1234"
+              texto="Ejem: Juan1234..."
               titulo="Usuario:"
               accion={cambiarTextoUsuario} />
-            <BarraTextoPassword
+            <BarraTexto
+              texto="Ejem: juan1234@gmail.com..."
+              titulo="Email:"
+              esVisible={!esInicioSesion}
+              accion={cambiarTextoEmail} />
+            <BarraTexto
               titulo="Contraseña:"
+              esPassword={true}
               accion={cambiarTextoContrasena} />
             <Vinculo texto="Olvidaste tu contraseña?" />
-            <BtnPrincipal texto="Iniciar sesión" />
+            <BtnPrincipal
+              texto={esInicioSesion ? "Iniciar sesión" : "Registrarse"} />
           </div>
         </div>
         <div className="div-panel-lateral">
@@ -45,6 +57,18 @@ function InicioSesion() {
             className="carrusel-tarjeta-texto-titulo titulo-sesion claro">
             Bienvenido a Konecta lab!
           </h1>
+          <p
+            className="texto-normal texto-claro centro-texto">
+            {esInicioSesion ? `¿Aún no tienes una cuenta?\n
+            ¡No te quedes fuera! Regístrate en Konecta lab y comienza a explorar 
+            nuevos entornos, experimentar con tecnología y desarrollar tus 
+            habilidades.`: `¿Ya tienes una cuenta?\n\n¡Qué bueno tenerte de vuelta!
+            Inicia sesión y continúa aprendiendo, practicando y descubriendo
+            todo lo que puedes crear con Konecta Lab.`}
+          </p>
+          <BtnSecundario
+            texto={esInicioSesion ? "Registrarse" : "Iniciar sesion"}
+            accion={() => setEsInicioSesion(!esInicioSesion)} />
         </div>
       </section>
     </div>

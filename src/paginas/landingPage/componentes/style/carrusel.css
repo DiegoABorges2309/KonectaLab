@@ -124,8 +124,11 @@
   font-family: var(--fuente-inter);
   font-size: clamp(0.5rem, 1vw + 1rem, 3rem);
   width: 100%;
-  color: var(--color-principal);
   margin: 0px;
+}
+
+.violeta {
+  color: var(--color-principal);
 }
 
 .div-children {

@@ -123,7 +123,7 @@ function TarjetaCarrusel(
       <div
         className="div-carrusel-tarjeta-divisor-texto">
         <h1
-          className="carrusel-tarjeta-texto-titulo">
+          className="carrusel-tarjeta-texto-titulo violeta">
           {titulo}
         </h1>
         <div
