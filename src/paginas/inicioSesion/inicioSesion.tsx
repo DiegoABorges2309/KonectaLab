@@ -8,8 +8,8 @@ import BtnPrincipal from "../../componentesGenerales/botones/botonPrincipal";
 import { useState } from "react";
 import BtnSecundario from "../../componentesGenerales/botones/botonSecundario";
 
-function InicioSesion() {
-  const [esInicioSesion, setEsInicioSesion] = useState(true);
+function InicioSesion({ inicioSesion = true }: { inicioSesion?: boolean }) {
+  const [esInicioSesion, setEsInicioSesion] = useState(inicioSesion);
   const [usuario, setUsuario] = useState("");
   const [email, setEmail] = useState("");
   const [contrasena, setContrasena] = useState("");
@@ -47,7 +47,7 @@ function InicioSesion() {
               titulo="Contraseña:"
               esPassword={true}
               accion={cambiarTextoContrasena} />
-            <Vinculo texto="Olvidaste tu contraseña?"
+            <Vinculo texto="¿Olvidaste tu contraseña?"
               esVisible={esInicioSesion} />
             <BtnPrincipal
               texto={esInicioSesion ? "Iniciar sesión" : "Registrarse"} />
@@ -56,7 +56,7 @@ function InicioSesion() {
         <div className={esInicioSesion ? "div-panel-lateral panel-lateral-iniciar-sesion" : "div-panel-lateral panel-lateral-registrar"}>
           <h1
             className="carrusel-tarjeta-texto-titulo titulo-sesion claro">
-            Bienvenido a Konecta lab!
+            ¡Bienvenido a Konecta lab!
           </h1>
           <p
             className="texto-normal texto-claro centro-texto">
