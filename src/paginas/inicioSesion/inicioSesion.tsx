@@ -27,7 +27,7 @@ function InicioSesion() {
   return (
     <div className="cuerpo-inicio-sesion">
       <section className="seccion-inicio-sesion">
-        <div className="div-inicio-sesion">
+        <div className={esInicioSesion ? "div-inicio-sesion inputs-iniciar-sesion" : "div-inicio-sesion inputs-registrar"}>
           <KonectalabLogo />
           <div className="div-inputs">
             <h1
@@ -47,12 +47,13 @@ function InicioSesion() {
               titulo="Contraseña:"
               esPassword={true}
               accion={cambiarTextoContrasena} />
-            <Vinculo texto="Olvidaste tu contraseña?" />
+            <Vinculo texto="Olvidaste tu contraseña?"
+              esVisible={esInicioSesion} />
             <BtnPrincipal
               texto={esInicioSesion ? "Iniciar sesión" : "Registrarse"} />
           </div>
         </div>
-        <div className="div-panel-lateral">
+        <div className={esInicioSesion ? "div-panel-lateral panel-lateral-iniciar-sesion" : "div-panel-lateral panel-lateral-registrar"}>
           <h1
             className="carrusel-tarjeta-texto-titulo titulo-sesion claro">
             Bienvenido a Konecta lab!

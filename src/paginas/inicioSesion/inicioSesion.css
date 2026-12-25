@@ -18,6 +18,7 @@
 .seccion-inicio-sesion {
   display: flex;
   flex-direction: row;
+  height: 35rem;
   background-color: var(--color-texto-claro);
   margin: auto;
   border-radius: 16px;
@@ -26,7 +27,7 @@
 .div-inicio-sesion {
   display: flex;
   flex-direction: column;
-  gap: 50px;
+  gap: 20px;
   padding: 2rem;
 }
 
@@ -35,7 +36,7 @@
   flex-direction: column;
   align-items: center;
   width: 20rem;
-  gap: 30px;
+  gap: 10px;
 }
 
 .div-panel-lateral {
@@ -45,6 +46,70 @@
   gap: 1.5rem;
   padding: 7rem 20px 7rem 20px;
   border-radius: 16px;
-  width: 21rem;
+  width: 22rem;
   background-image: linear-gradient(140deg, var(--color-principal), #6235D5);
+}
+
+@keyframes animacion-registrar-panel-lateral {
+  from {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes animacion-iniciar-sesion-panel-lateral {
+  from {
+    opacity: 1;
+    transform: translateX(-100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+}
+
+@keyframes animacion-registrar-inputs {
+  from {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(100%);
+  }
+}
+
+@keyframes animacion-iniciar-sesion-inputs {
+  from {
+    opacity: 1;
+    transform: translateX(100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0%);
+  }
+}
+
+.panel-lateral-registrar {
+  animation: animacion-registrar-panel-lateral 0.5s ease-out forwards;
+}
+
+.panel-lateral-iniciar-sesion {
+  animation: animacion-iniciar-sesion-panel-lateral 0.5s ease-out forwards;
+}
+
+.inputs-registrar {
+  animation: animacion-registrar-inputs 0.5s ease-out forwards;
+}
+
+.inputs-iniciar-sesion {
+  animation: animacion-iniciar-sesion-inputs 0.5s ease-out forwards;
 }
