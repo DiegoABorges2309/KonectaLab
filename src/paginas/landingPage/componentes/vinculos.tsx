@@ -12,7 +12,9 @@ function Vinculo({ texto, esVisible = true, link = "#" }: vinculoInter) {
   }
 
   return (
-    <a href={link}>
+    <a
+      className="link"
+      href={link}>
       {texto}
     </a>
   );

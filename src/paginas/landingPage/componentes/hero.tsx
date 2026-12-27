@@ -4,9 +4,8 @@ import postgresSQlIcon from "../../../assets/imagenes/postgresSQLICON.webp"
 import linuxIcon from "../../../assets/imagenes/linuxIcon.webp"
 import heroImage from "../../../assets/imagenes/heroImage.webp"
 import heroImageMovil from "../../../assets/imagenes/heroImageMovil.webp"
-import BtnPrincipal from "../../../componentesGenerales/botones/botonPrincipal";
-import BtnSecundario from "../../../componentesGenerales/botones/botonSecundario";
 import TarjetaTecnologia from "./tarjetaDeTecnologias";
+import { LinkBotonPrincipal, LinkBotonSecundario } from "../../../componentesGenerales/inputs/linkBoton"
 
 function Hero() {
   return (
@@ -32,10 +31,11 @@ function Hero() {
           >Explora laboratorios virtuales desde tu navegador.
           </p>
           <div className="botones-div botones-movil">
-            <BtnSecundario
+            <LinkBotonSecundario
               texto="Explorar laboratorios"
+              url="/inicioSesion"
             />
-            <BtnPrincipal
+            <LinkBotonPrincipal
               texto="Descubrir NEXORA AI"
             />
           </div>

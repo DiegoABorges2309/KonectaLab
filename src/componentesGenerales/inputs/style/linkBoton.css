@@ -1,0 +1,23 @@
+.link-boton {
+  padding: 10px;
+  border: 0px;
+  border-radius: 8px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.link-boton.principal:hover {
+  background-color: var(--color-principal-oscuro-claro);
+}
+
+.link-boton.principal:active {
+  background-color: var(--color-principal);
+}
+
+.link-boton.secundario:hover {
+  background-color: var(--color-purpura);
+}
+
+.link-boton.secundario:active {
+  background-color: var(--color-secundario);
+}
