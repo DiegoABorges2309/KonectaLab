@@ -15,12 +15,15 @@ function InicioSesion({ inicioSesion = true }: { inicioSesion?: boolean }) {
   const [contrasena, setContrasena] = useState("");
 
   const cambiarTextoUsuario = (texto: string) => {
+    console.log(usuario);
     setUsuario(texto);
   };
   const cambiarTextoContrasena = (texto: string) => {
+    console.log(email);
     setContrasena(texto);
   };
   const cambiarTextoEmail = (texto: string) => {
+    console.log(contrasena);
     setEmail(texto);
   };
 

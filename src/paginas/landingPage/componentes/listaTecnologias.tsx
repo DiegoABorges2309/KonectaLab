@@ -71,7 +71,7 @@ function TarjetaTecnologias({ children, titulo, imagen }:
         <img
           className="titulo-tecnologias-img"
           src={imagen} />
-        <h1 className="carrusel-tarjeta-texto-titulo">
+        <h1 className="carrusel-tarjeta-texto-titulo violeta">
           {titulo}
         </h1>
       </div>
