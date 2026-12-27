@@ -17,7 +17,6 @@ function Carrusel() {
   const [estadoTerceraTarjeta, setEstadoTercTar] = useState(2)
 
   const ejecutarCambio = () => {
-    console.log("hola");
     setEstadoPrimTar(CambiarEstadoSig(estadoPrimeraTarjeta));
     setEstadoSegunTar(CambiarEstadoSig(estadoSegundaTarjeta));
     setEstadoTercTar(CambiarEstadoSig(estadoTerceraTarjeta));
@@ -38,7 +37,7 @@ function Carrusel() {
               limites.
             </h1>
           </div>
-          <p className="texto-div-texto">
+          <p className="texto-normal centro-texto texto-oscuro w-mid">
             Aprender programación y administración de sistemas
             no debería depender de las capacidades de tu computadora.
           </p>
@@ -51,16 +50,14 @@ function Carrusel() {
             accionBtn={ejecutarCambio}
           >
             <p
-              className="carrusel-tarjeta-texto-descriptivo" >
-              En Konecta Lab queremos que tu aprendizaje vaya más allá de
-              las clases. Explora nuevas tecnologías, descubre herramientas
-              y pon a prueba tus conocimientos en espacios diseñados para
-              aprender haciendo.
+              className="texto-normal texto-oscuro" >
+              En Konecta Lab queremos que aprendas más allá de las clases.
             </p>
             <p
-              className="carrusel-tarjeta-texto-descriptivo" >
-              Cada experiencia es una oportunidad para desarrollar
-              tus habilidades y descubrir todo lo que eres capaz de crear.
+              className="texto-normal texto-oscuro" >
+              Explora nuevas tecnologías, descubre herramientas y pon a
+              prueba tus conocimientos mientras desarrollas tus habilidades
+              y das vida a tus ideas.
             </p>
           </TarjetaCarrusel>
           <TarjetaCarrusel
@@ -69,14 +66,12 @@ function Carrusel() {
             estado={estadoSegundaTarjeta}
             accionBtn={ejecutarCambio}>
             <p
-              className="carrusel-tarjeta-texto-descriptivo" >
+              className="texto-normal texto-oscuro" >
               Explora diferentes lenguajes de programación y descubre nuevas
-              formas de desarrollar tus ideas. Escribe y ejecuta código
-              directamente desde tu navegador, experimenta con entornos
-              virtuales y pon a prueba tus conocimientos.
+              formas de crear.
             </p>
             <p
-              className="carrusel-tarjeta-texto-descriptivo" >
+              className="texto-normal texto-oscuro" >
               Cada práctica te permitirá comprender mejor cómo funciona la tecnología y
               adquirir habilidades que podrás aplicar en tus propios proyectos.
             </p>
@@ -87,15 +82,14 @@ function Carrusel() {
             estado={estadoTerceraTarjeta}
             accionBtn={ejecutarCambio} >
             <p
-              className="carrusel-tarjeta-texto-descriptivo" >
+              className="texto-normal texto-oscuro" >
               Accede a tus laboratorios desde cualquier dispositivo y continúa aprendiendo
-              estés donde estés. Ya sea desde tu teléfono, laptop o computadora, tendrás
-              la libertad de explorar, practicar y avanzar a tu propio ritmo.
+              a tu manera.
             </p>
             <p
-              className="carrusel-tarjeta-texto-descriptivo" >
-              Tu aprendizaje no tiene por qué detenerse por el dispositivo que utilices.
-              Siempre tendrás nuevas oportunidades para seguir experimentando.
+              className="texto-normal texto-oscuro" >
+              Explora, practica y desarrolla tus habilidades desde tu teléfono, laptop o
+              computadora, sin importar dónde estés.
             </p>
           </TarjetaCarrusel>
         </div>

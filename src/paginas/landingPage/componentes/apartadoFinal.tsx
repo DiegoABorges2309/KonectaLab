@@ -18,20 +18,20 @@ function ApartadoFinal() {
         <div
           className="div-apartado-final-textos">
           <p
-            className="p-apartado-final-textos">
+            className="texto-normal texto-claro">
             Explora nuevos entornos, experimenta con
             tecnología y desarrolla las habilidades
             que te acercarán a tus metas.
           </p>
           <p
-            className="p-apartado-final-textos">
+            className="texto-normal texto-claro">
             No importa desde dónde comiences ni qué
             dispositivo tengas. Konecta lab te ofrece
             un espacio para aprender, crear y descubrir
             todo lo que eres capaz de hacer.
           </p>
           <p
-            className="p-apartado-final-textos">
+            className="texto-normal texto-claro">
             Tu laboratorio te está esperando.
           </p>
           <BtnSecundario

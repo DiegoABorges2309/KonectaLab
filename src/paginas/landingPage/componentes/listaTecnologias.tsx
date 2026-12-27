@@ -17,7 +17,7 @@ function ListaTecnologias() {
           <TarjetaTecnologias
             titulo="Servidores"
             imagen={servidorVioletIcon}>
-            <p className="carrusel-tarjeta-texto-descriptivo texto-tecnologias">
+            <p className="texto-normal texto-oscuro">
               Aprende sobre servicios, administración de servidores
               y configuración de infraestructura.
             </p>
@@ -25,7 +25,7 @@ function ListaTecnologias() {
           <TarjetaTecnologias
             titulo="Base de datos"
             imagen={baseDatosVioletIcon}>
-            <p className="carrusel-tarjeta-texto-descriptivo texto-tecnologias">
+            <p className="texto-normal texto-oscuro">
               Practica consultas SQL,
               diseña estructuras y
               experimenta con bases de datos.
@@ -34,7 +34,7 @@ function ListaTecnologias() {
           <TarjetaTecnologias
             titulo="Programación"
             imagen={pythonVioletIcon}>
-            <p className="carrusel-tarjeta-texto-descriptivo texto-tecnologias">
+            <p className="texto-normal texto-oscuro">
               Escribe y ejecuta código en diferentes lenguajes de
               programación, incluyendo Python y js.
             </p>
@@ -42,7 +42,7 @@ function ListaTecnologias() {
           <TarjetaTecnologias
             titulo="Linux y Terminales"
             imagen={linuxVioletIcon}>
-            <p className="carrusel-tarjeta-texto-descriptivo texto-tecnologias">
+            <p className="texto-normal texto-oscuro">
               Explora sistemas operativos, comandos, administración
               de archivos y herramientas de Linux.
             </p>
@@ -52,7 +52,7 @@ function ListaTecnologias() {
           <img
             src={robotOrbita} />
           <p
-            className="carrusel-tarjeta-texto-descriptivo texto-tecnologias">
+            className="texto-normal texto-oscuro centro-texto">
             En Konecta creemos que aprender tecnología va más allá
             de conocer herramientas: se trata de experimentar,
             superar desafíos y descubrir todo lo que puedes crear.
