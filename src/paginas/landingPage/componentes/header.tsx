@@ -1,13 +1,13 @@
 import "./style/header.css"
 import KonectalabLogo from "../../../componentesGenerales/logo/konectaLab";
 import Vinculo from "./vinculos";
-import BtnPrincipal from "../../../componentesGenerales/botones/botonPrincipal";
-import BtnSecundario from "../../../componentesGenerales/botones/botonSecundario";
 import BtnMenu from "./botonMenu";
+import { LinkBotonPrincipal, LinkBotonSecundario } from "../../../componentesGenerales/inputs/linkBoton";
 
 import { LucideUserRound } from "lucide-react";
 import { LucideUserRoundPlus } from "lucide-react";
 import { LucideTextAlignJustify } from "lucide-react";
+
 
 function Header({ setEsVisible }: { setEsVisible: () => void }) {
   return (
@@ -45,13 +45,15 @@ export function SeccionVinculos() {
 export function SeccionBotones() {
   return (
     <>
-      <BtnSecundario
+      <LinkBotonSecundario
         texto="Registrarse"
         icono={LucideUserRoundPlus}
+        url="/registroUsuario"
       />
-      <BtnPrincipal
+      <LinkBotonPrincipal
         texto="Iniciar Sesión"
         icono={LucideUserRound}
+        url="/inicioSesion"
       />
     </>
   );

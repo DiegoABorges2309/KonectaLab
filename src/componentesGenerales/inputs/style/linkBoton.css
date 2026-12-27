@@ -1,5 +1,10 @@
 .link-boton {
-  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px;
   border: 0px;
   border-radius: 8px;
   text-decoration: none;
@@ -20,4 +25,10 @@
 
 .link-boton.secundario:active {
   background-color: var(--color-secundario);
+}
+
+@media(max-width:440px) {
+  .link-boton {
+    font-size: 16px;
+  }
 }

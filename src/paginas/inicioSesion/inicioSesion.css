@@ -2,6 +2,7 @@
   display: flex;
   width: 100vw;
   height: 100vh;
+  overflow: hidden;
   background-image: url(../../assets/imagenes/fondoInicioSesion.webp);
   background-repeat: no-repeat;
   background-size: cover;
@@ -48,7 +49,7 @@
   padding: 7rem 20px 7rem 20px;
   border-radius: 16px;
   width: 22rem;
-  background-image: linear-gradient(140deg, var(--color-principal), #6235D5);
+  background-image: linear-gradient(140deg, var(--color-principal-claro), #6235D5);
 }
 
 
@@ -56,7 +57,7 @@
   from {
     opacity: 1;
     transform: translateX(0%);
-    background-image: linear-gradient(140deg, var(--color-principal), #6235D5);
+    background-image: linear-gradient(140deg, var(--color-principal-claro), #6235D5);
 
   }
 
@@ -79,7 +80,7 @@
   to {
     opacity: 1;
     transform: translateX(0%);
-    background-image: linear-gradient(140deg, var(--color-principal), #6235D5);
+    background-image: linear-gradient(140deg, var(--color-principal-claro), #6235D5);
   }
 }
 
@@ -121,4 +122,48 @@
 
 .inputs-iniciar-sesion {
   animation: animacion-iniciar-sesion-inputs 0.5s ease-out forwards;
+}
+
+@media(max-width:440px) {
+  .cuerpo-inicio-sesion {
+    background-image: url("../../assets/imagenes/fondoInicioSesionMovil.webp");
+    background-size: 100vw;
+    overflow-y: auto;
+  }
+
+  .seccion-inicio-sesion {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .div-inicio-sesion {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .div-panel-lateral {
+    box-sizing: border-box;
+    padding: auto;
+    width: 100vw;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    height: max-content;
+  }
+
+  .panel-lateral-registrar {
+    animation: none;
+  }
+
+  .panel-lateral-iniciar-sesion {
+    animation: none;
+  }
+
+  .inputs-registrar {
+    animation: none;
+  }
+
+  .inputs-iniciar-sesion {
+    animation: none;
+  }
 }

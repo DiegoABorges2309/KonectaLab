@@ -37,6 +37,7 @@ function InicioSesion({ inicioSesion = true }: { inicioSesion?: boolean }) {
             <BarraTexto
               texto="Ejem: Juan1234..."
               titulo="Usuario:"
+              esVisible={esInicioSesion}
               accion={cambiarTextoUsuario} />
             <BarraTexto
               texto="Ejem: juan1234@gmail.com..."
@@ -46,6 +47,11 @@ function InicioSesion({ inicioSesion = true }: { inicioSesion?: boolean }) {
             <BarraTexto
               titulo="Contraseña:"
               esPassword={true}
+              accion={cambiarTextoContrasena} />
+            <BarraTexto
+              titulo="Confirme la contraseña:"
+              esPassword={true}
+              esVisible={!esInicioSesion}
               accion={cambiarTextoContrasena} />
             <Vinculo texto="¿Olvidaste tu contraseña?"
               esVisible={esInicioSesion} />
