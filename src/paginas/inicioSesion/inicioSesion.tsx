@@ -4,17 +4,23 @@ import KonectalabLogo from "../../componentesGenerales/logo/konectaLab";
 import BarraTexto from "../../componentesGenerales/inputs/barraTexto";
 import Vinculo from "../landingPage/componentes/vinculos";
 import BtnPrincipal from "../../componentesGenerales/botones/botonPrincipal";
+import BtnSecundario from "../../componentesGenerales/botones/botonSecundario";
+import BarraAlerta from "./componentes/barraAlerta";
 
 import { useState } from "react";
-import BtnSecundario from "../../componentesGenerales/botones/botonSecundario";
+import { LucideCircleX } from "lucide-react";
+
 
 function InicioSesion({ inicioSesion = true }: { inicioSesion?: boolean }) {
+  const [msgError, setMsgError] = useState("Error");
+  const [esVisibleError, setEsVisibleError] = useState(false);
   const [esInicioSesion, setEsInicioSesion] = useState(inicioSesion);
   const [usuario, setUsuario] = useState("");
   const [email, setEmail] = useState("");
   const [contrasena, setContrasena] = useState("");
 
   const cambiarTextoUsuario = (texto: string) => {
+    setMsgError("Error")
     console.log(usuario);
     setUsuario(texto);
   };
@@ -29,6 +35,11 @@ function InicioSesion({ inicioSesion = true }: { inicioSesion?: boolean }) {
 
   return (
     <div className="cuerpo-inicio-sesion">
+      <BarraAlerta
+        icono={LucideCircleX}
+        ocultar={() => setEsVisibleError(false)}
+        esVisible={esVisibleError}
+        msg={msgError} />
       <section className="seccion-inicio-sesion">
         <div className={esInicioSesion ? "div-inicio-sesion inputs-iniciar-sesion" : "div-inicio-sesion inputs-registrar"}>
           <KonectalabLogo />
@@ -59,6 +70,7 @@ function InicioSesion({ inicioSesion = true }: { inicioSesion?: boolean }) {
             <Vinculo texto="¿Olvidaste tu contraseña?"
               esVisible={esInicioSesion} />
             <BtnPrincipal
+              accion={() => setEsVisibleError(!esVisibleError)}
               texto={esInicioSesion ? "Iniciar sesión" : "Registrarse"} />
           </div>
         </div>

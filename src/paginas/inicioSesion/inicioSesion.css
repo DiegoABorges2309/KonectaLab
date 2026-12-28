@@ -1,4 +1,5 @@
 .cuerpo-inicio-sesion {
+  position: relative;
   display: flex;
   width: 100vw;
   height: 100vh;
@@ -6,6 +7,7 @@
   background-image: url(../../assets/imagenes/fondoInicioSesion.webp);
   background-repeat: no-repeat;
   background-size: cover;
+  justify-content: center;
 }
 
 .titulo-sesion {
@@ -55,7 +57,7 @@
 
 @keyframes animacion-registrar-panel-lateral {
   from {
-    opacity: 1;
+    opacity: 0;
     transform: translateX(0%);
     background-image: linear-gradient(140deg, var(--color-principal-claro), #6235D5);
 
@@ -71,10 +73,9 @@
 
 @keyframes animacion-iniciar-sesion-panel-lateral {
   from {
-    opacity: 1;
+    opacity: 0;
     transform: translateX(-100%);
     background-image: linear-gradient(140deg, var(--color-principal-oscuro-claro), var(--color-principal));
-
   }
 
   to {
@@ -86,7 +87,7 @@
 
 @keyframes animacion-registrar-inputs {
   from {
-    opacity: 1;
+    opacity: 0;
     transform: translateX(0%);
   }
 
@@ -98,7 +99,7 @@
 
 @keyframes animacion-iniciar-sesion-inputs {
   from {
-    opacity: 1;
+    opacity: 0;
     transform: translateX(100%);
   }
 
@@ -132,6 +133,8 @@
   }
 
   .seccion-inicio-sesion {
+    margin: 0;
+    margin-top: auto;
     display: flex;
     flex-direction: column;
     width: 100%;
@@ -144,26 +147,68 @@
 
   .div-panel-lateral {
     box-sizing: border-box;
-    padding: auto;
+    padding: 30px;
     width: 100vw;
     border-bottom-left-radius: 0;
     border-bottom-right-radius: 0;
     height: max-content;
   }
 
+  @keyframes animacion-movil-panel-lateral-registro {
+    from {
+      opacity: 0.5;
+    }
+
+    to {
+      opacity: 1;
+      background-image: linear-gradient(140deg, var(--color-principal-oscuro-claro), var(--color-principal));
+    }
+  }
+
+  @keyframes animacion-movil-panel-lateral-inicio-sesion {
+    from {
+      opacity: 0.5;
+    }
+
+    to {
+      opacity: 1;
+      background-image: linear-gradient(140deg, var(--color-principal-claro), #6235D5);
+    }
+  }
+
+  @keyframes animacion-movil-inputs-registrar {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes animacion-movil-inputs-iniciar-sesion {
+    from {
+      opacity: 0;
+    }
+
+    to {
+      opacity: 1;
+    }
+  }
+
   .panel-lateral-registrar {
-    animation: none;
+    animation: animacion-movil-panel-lateral-registro 0.25s ease-out forwards;
   }
 
   .panel-lateral-iniciar-sesion {
-    animation: none;
+    animation: animacion-movil-panel-lateral-inicio-sesion 0.25s ease-out forwards;
   }
 
   .inputs-registrar {
-    animation: none;
+    animation: animacion-movil-inputs-registrar 0.25s ease-out forwards;
   }
 
   .inputs-iniciar-sesion {
-    animation: none;
+    animation: animacion-movil-inputs-iniciar-sesion 0.25s ease-out forwards;
   }
 }
