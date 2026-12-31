@@ -15,18 +15,18 @@ type Config struct {
 
 func LoadConfig() *Config {
 	if err := godotenv.Load(); err != nil {
-		log.Fatalln("Error al cargar las variables de entorno")
+		log.Println("Error al cargar las variables de entorno")
 		return nil
 	}
 
 	dbURL := os.Getenv("DATABASE_URL")
 	if dbURL == "" {
-		log.Fatalln("Error al cargar la url de postgres")
+		log.Println("Error al cargar la url de postgres")
 		return nil
 	}
 	port := os.Getenv("PORT")
 	if port == "" {
-		log.Fatalln("Error al cargar el puerto")
+		log.Println("Error al cargar el puerto")
 		return nil
 	}
 
