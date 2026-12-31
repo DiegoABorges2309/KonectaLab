@@ -1,3 +1,4 @@
+// Package crud es un paquete...
 package crud
 
 import (
@@ -17,7 +18,7 @@ type DBContext struct {
 // }
 
 func ObtenerUsuario(datos *modelos.JSONInicioSesion, ctx context.Context, db *pgxpool.Pool) *DBContext {
-	const query = `select id from usuario where nombre_usuario = $1 and contrasena_hash = $2`
+	const query = `select id from usuario where nombre_usuario = $1 and contrasena_hash = 2$`
 	err := db.QueryRow(
 		ctx,
 		query,
