@@ -10,6 +10,7 @@ import (
 
 type Config struct {
 	DBUrl string
+	Port  string
 }
 
 func LoadConfig() *Config {
@@ -18,11 +19,16 @@ func LoadConfig() *Config {
 		return nil
 	}
 
-	dbURL := os.Getenv("DB_URL")
+	dbURL := os.Getenv("DATABASE_URL")
 	if dbURL == "" {
 		log.Fatalln("Error al cargar la url de postgres")
 		return nil
 	}
+	port := os.Getenv("PORT")
+	if port == "" {
+		log.Fatalln("Error al cargar el puerto")
+		return nil
+	}
 
-	return &Config{DBUrl: dbURL}
+	return &Config{DBUrl: dbURL, Port: port}
 }
