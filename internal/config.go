@@ -4,8 +4,6 @@ package internal
 import (
 	"log"
 	"os"
-
-	"github.com/joho/godotenv"
 )
 
 type Config struct {
@@ -14,11 +12,10 @@ type Config struct {
 }
 
 func LoadConfig() *Config {
-	if err := godotenv.Load(); err != nil {
-		log.Println("Error al cargar las variables de entorno")
-		return nil
-	}
-
+	// if err := godotenv.Load(); err != nil {
+	// 	log.Println("Error al cargar las variables de entorno")
+	// 	return nil
+	// }
 	dbURL := os.Getenv("DATABASE_URL")
 	if dbURL == "" {
 		log.Println("Error al cargar la url de postgres")
